@@ -1,0 +1,156 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Grocery Store List Optimization\n\n\nUsing integer programming to balance grocery prices, transportation costs, availability, and consumer preferences.\n\n\n\nDiana Batista and Shea Rose\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Grocery Store List Optimization",
+    "section": "",
+    "text": "This project focuses on developing a mathematical optimization model to minimize grocery shopping costs while considering transportation expenses, product availability, consumer preferences, and budget constraints."
+  },
+  {
+    "objectID": "posts/index.html#project-overview",
+    "href": "posts/index.html#project-overview",
+    "title": "Grocery Store List Optimization",
+    "section": "",
+    "text": "This project focuses on developing a mathematical optimization model to minimize grocery shopping costs while considering transportation expenses, product availability, consumer preferences, and budget constraints."
+  },
+  {
+    "objectID": "posts/index.html#project-objective",
+    "href": "posts/index.html#project-objective",
+    "title": "Grocery Store List Optimization",
+    "section": "Project Objective",
+    "text": "Project Objective\nOur objective was to determine the most cost-efficient grocery purchasing strategy across Walmart, Target, and Whole Foods."
+  },
+  {
+    "objectID": "posts/index.html#tools-and-technologies",
+    "href": "posts/index.html#tools-and-technologies",
+    "title": "Grocery Store List Optimization",
+    "section": "Tools and Technologies",
+    "text": "Tools and Technologies\n\nAMPL\nCPLEX\nGoogle Colab\nMicrosoft Excel\nBinary Integer Programming"
+  },
+  {
+    "objectID": "posts/index.html#methodology",
+    "href": "posts/index.html#methodology",
+    "title": "Grocery Store List Optimization",
+    "section": "Methodology",
+    "text": "Methodology\nOur team developed an integer programming model to evaluate grocery purchasing decisions based on product prices, transportation costs, availability, and consumer preferences."
+  },
+  {
+    "objectID": "posts/index.html#results",
+    "href": "posts/index.html#results",
+    "title": "Grocery Store List Optimization",
+    "section": "Results",
+    "text": "Results\n\n\n\nGrocery Cost Comparison"
+  },
+  {
+    "objectID": "posts/index.html#skills-developed",
+    "href": "posts/index.html#skills-developed",
+    "title": "Grocery Store List Optimization",
+    "section": "Skills Developed",
+    "text": "Skills Developed\n\nMathematical modeling\nInteger programming\nData analysis\nSensitivity analysis\nProblem-solving\nTeam collaboration"
+  },
+  {
+    "objectID": "posts/index.html#full-project-proposal",
+    "href": "posts/index.html#full-project-proposal",
+    "title": "Grocery Store List Optimization",
+    "section": "Full Project Proposal",
+    "text": "Full Project Proposal\nDownload Full Project Proposal"
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html",
+    "href": "posts/grocery-optimization/index.html",
+    "title": "Grocery Store List Optimization",
+    "section": "",
+    "text": "Diana Batista: https://diana09.quarto.pub\nFor INEG 26103: Introduction to Operations Research, our team developed a model to determine where to purchase a list of 20 grocery products while accounting for grocery prices, fuel costs, product availability, consumer preferences, and a spending budget. We compared Walmart, Target, and Whole Foods in Fayetteville, Arkansas, using Reid Hall as the starting location."
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html#project-overview",
+    "href": "posts/grocery-optimization/index.html#project-overview",
+    "title": "Grocery Store List Optimization",
+    "section": "",
+    "text": "Diana Batista: https://diana09.quarto.pub\nFor INEG 26103: Introduction to Operations Research, our team developed a model to determine where to purchase a list of 20 grocery products while accounting for grocery prices, fuel costs, product availability, consumer preferences, and a spending budget. We compared Walmart, Target, and Whole Foods in Fayetteville, Arkansas, using Reid Hall as the starting location."
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html#mathematical-model",
+    "href": "posts/grocery-optimization/index.html#mathematical-model",
+    "title": "Grocery Store List Optimization",
+    "section": "Mathematical model",
+    "text": "Mathematical model\nWe formulated a binary integer program using AMPL and CPLEX in Google Colab, with Excel to organize the input data. The model uses three binary decision variables:\n\n\\(X_{ij}\\): whether product \\(i\\) is purchased at store \\(j\\).\n\\(Y_j\\): whether store \\(j\\) is visited.\n\\(Z_i\\): whether product \\(i\\) is skipped.\n\nThe objective minimizes grocery expenses, fuel expenses, and hypothetical penalties for skipped items:\n\\[\n\\min \\sum_{i\\in I}\\sum_{j\\in J} P_{ij}X_{ij} + \\sum_{j\\in J}\\frac{GD_j}{M}Y_j + \\sum_{i\\in I}q_i Z_i\n\\]\nHere, \\(q_i\\) represents the penalty for skipping product \\(i\\). The model requires each product to be purchased once or skipped, links purchases to store visits, restricts purchases to available inventory, and keeps actual spending within the budget.\n\\[\n\\sum_{j\\in J}X_{ij}+Z_i=1 \\quad \\forall i\\in I\n\\]\n\\[\nX_{ij}\\le Y_j,\\qquad X_{ij}\\le A_{ij}\\quad \\forall i\\in I,j\\in J\n\\]\n\\[\n\\sum_{i\\in I}\\sum_{j\\in J}P_{ij}X_{ij}+\\sum_{j\\in J}\\frac{GD_j}{M}Y_j\\le B\n\\]"
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html#baseline-results",
+    "href": "posts/grocery-optimization/index.html#baseline-results",
+    "title": "Grocery Store List Optimization",
+    "section": "Baseline results",
+    "text": "Baseline results\nThe report’s baseline assumes full availability, a $150 budget, gasoline at $3 per gallon, fuel efficiency of 25 miles per gallon, and a separate round trip for each selected store.\n\n\n\nStore\nReported total cost\n\n\n\n\nWalmart\n$52.32\n\n\nTarget\n$60.40\n\n\nWhole Foods\n$78.43\n\n\n\nThe report identifies Walmart as the lowest-cost option for purchasing all 20 products, with a reported remaining budget of $97.68. These are the reported aggregate results, not independently verified prices or recalculated solver outputs."
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html#ampl-optimization",
+    "href": "posts/grocery-optimization/index.html#ampl-optimization",
+    "title": "Grocery Store List Optimization",
+    "section": "Ampl Optimization",
+    "text": "Ampl Optimization\nThe following AMPL code was developed to determine the optimal grocery purchasing strategy while considering product prices, transportation costs, availability, and consumer preferences."
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html#model-extensions-and-sensitivity-analysis",
+    "href": "posts/grocery-optimization/index.html#model-extensions-and-sensitivity-analysis",
+    "title": "Grocery Store List Optimization",
+    "section": "Model extensions and sensitivity analysis",
+    "text": "Model extensions and sensitivity analysis\nTo make the model more realistic, we introduced a binary availability matrix and penalties for leaving products unpurchased. Higher penalties represent products that a shopper is less willing to skip. These penalties influence the objective but do not count toward actual spending.\nThe report describes a $45 budget experiment that resulted in four unpurchased products and a total hypothetical penalty of 10. We also added budget sensitivity analysis to examine how purchasing decisions change as the available budget changes."
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html#limitations-and-takeaways",
+    "href": "posts/grocery-optimization/index.html#limitations-and-takeaways",
+    "title": "Grocery Store List Optimization",
+    "section": "Limitations and takeaways",
+    "text": "Limitations and takeaways\nThe model illustrates how optimization can support everyday purchasing decisions by balancing competing priorities. Prices and penalties are illustrative inputs, and the assumed travel distances require independent verification. The report contains some inconsistencies between item-level prices and reported aggregate totals, so the baseline figures above are presented as reported rather than independently validated."
+  },
+  {
+    "objectID": "posts/grocery-optimization/index.html#project-materials",
+    "href": "posts/grocery-optimization/index.html#project-materials",
+    "title": "Grocery Store List Optimization",
+    "section": "Project materials",
+    "text": "Project materials\nView or download the full project presentation (PDF)\nView or download the full project report (PDF)\nThe report documents the input data, mathematical formulation, analysis, and use of AI tools for data preparation and modeling assistance."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Shea Rose",
+    "section": "",
+    "text": "Welcome to my e-Portfolio! I am an Industrial Engineering student at the University of Arkansas with an interest in optimization, data analysis, and problem-solving.\nThroughout my coursework, I have developed skills in mathematical modeling, programming, and analytical decision-making.\nThis portfolio highlights my academic projects and the technical skills I have developed throughout my education."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Shea Rose",
+    "section": "",
+    "text": "Welcome to my e-Portfolio! I am an Industrial Engineering student at the University of Arkansas with an interest in optimization, data analysis, and problem-solving.\nThroughout my coursework, I have developed skills in mathematical modeling, programming, and analytical decision-making.\nThis portfolio highlights my academic projects and the technical skills I have developed throughout my education."
+  }
+]

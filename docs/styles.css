@@ -1,0 +1,40 @@
+---
+title: "styles"
+format: html
+body {
+  background-color: white;
+  color: #25354a;
+}
+
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #dddddd;
+}
+
+.navbar-title {
+  color: #25354a !important;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #25354a !important;
+}
+
+.nav-link:hover {
+  color: #527aab !important;
+}
+
+h1, h2, h3 {
+  color: #25354a;
+}
+
+.quarto-grid-item {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.quarto-grid-item:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+---
+
