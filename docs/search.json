@@ -11,7 +11,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Grocery Store List Optimization\n\n\nUsing integer programming to balance grocery prices, transportation costs, availability, and consumer preferences.\n\n\n\nDiana Batista and Shea Rose\n\n\n\n\n\n\nNo matching items"
+    "text": "Grocery Store List Optimization\n\n\nUsing integer programming to balance grocery prices, transportation costs, availability, and consumer preferences.\n\n\n\nDiana Batista and Shea Rose\n\n\n\n\n\n\n\n\n\n\n\n\n\nPGA Golf Course Route Optimization\n\n\nA Java-based optimization application designed to generate efficient travel routes between golf courses using geographic data and heuristic algorithms.\n\n\n\nAlex Espey, Caitlin Bradley, Shea Rose\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/welcome/index.html",
@@ -19,6 +19,83 @@
     "title": "Welcome To My Blog",
     "section": "",
     "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html",
+    "href": "posts/pgaTour-computing/index.html",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "",
+    "text": "This project focuses on developing an interactive application that helps users identify golf courses within a specified geographic radius and generate an efficient travel route between selected courses.\nThe application combines geographic data, optimization algorithms, and an interactive user interface to support travel planning and decision-making."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#project-overview",
+    "href": "posts/pgaTour-computing/index.html#project-overview",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "",
+    "text": "This project focuses on developing an interactive application that helps users identify golf courses within a specified geographic radius and generate an efficient travel route between selected courses.\nThe application combines geographic data, optimization algorithms, and an interactive user interface to support travel planning and decision-making."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#project-objective",
+    "href": "posts/pgaTour-computing/index.html#project-objective",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "Project Objective",
+    "text": "Project Objective\nThe objective of this project was to develop a user-friendly application that reduces travel distance between golf courses while allowing users to customize their starting location and search radius.The Vaadin also allows the user to enter in their own handicap stats that allwo them to therefore calculate their expected success rate on each of the courses in the dataset."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#tools-and-technologies",
+    "href": "posts/pgaTour-computing/index.html#tools-and-technologies",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "Tools and Technologies",
+    "text": "Tools and Technologies\n\nJava\nVaadin\nTablesaw\nCSV Data Processing\nHaversine Distance Formula\nNearest Neighbor Heuristic\nObject-Oriented Programming"
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#methodology",
+    "href": "posts/pgaTour-computing/index.html#methodology",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "Methodology",
+    "text": "Methodology\nThe application uses geographic coordinates to identify golf courses within a user-defined radius.\nThe Haversine formula calculates the distance between geographic locations using latitude and longitude.\nA nearest neighbor heuristic then generates a route by repeatedly selecting the closest unvisited golf course.\nThis approach provides a computationally efficient solution without evaluating every possible route combination."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#my-contribution",
+    "href": "posts/pgaTour-computing/index.html#my-contribution",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "My Contribution",
+    "text": "My Contribution\nMy primary contribution was developing the heuristic optimization algorithm used to generate the golf course route.\nThe algorithm identifies the nearest available golf course, adds it to the route, updates the current location, and repeats this process until all eligible courses have been visited."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#application-features",
+    "href": "posts/pgaTour-computing/index.html#application-features",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "Application Features",
+    "text": "Application Features\n\nCustom starting latitude and longitude\nUser-defined search radius\nGolf course filtering\nAutomated route generation\nTotal estimated travel mileage\nInteractive Vaadin interface"
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#limitations",
+    "href": "posts/pgaTour-computing/index.html#limitations",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "Limitations",
+    "text": "Limitations\nThe nearest neighbor heuristic does not guarantee a globally optimal solution.\nAdditionally, the Haversine formula measures straight-line geographic distance rather than actual driving distance."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#skills-developed",
+    "href": "posts/pgaTour-computing/index.html#skills-developed",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "Skills Developed",
+    "text": "Skills Developed\n\nAlgorithm development\nHeuristic optimization\nJava programming\nGeographic data analysis\nUser interface development\nSoftware integration\nTechnical problem-solving\nTeam collaboration\n\nView or download the full project report (PDF)\nThe complete Java implementation, including the heuristic solver, geographic filtering, distance calculations, and Vaadin interface, is available on GitHub."
+  },
+  {
+    "objectID": "posts/pgaTour-computing/index.html#java-source-code",
+    "href": "posts/pgaTour-computing/index.html#java-source-code",
+    "title": "PGA Golf Course Route Optimization",
+    "section": "Java Source Code",
+    "text": "Java Source Code\nThe complete Java implementation, including the heuristic solver, geographic filtering, distance calculations, and Vaadin interface, is available on GitHub.\nView Java Source Code on GitHub"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download My Resume"
   },
   {
     "objectID": "posts/post-with-code/index.html",
