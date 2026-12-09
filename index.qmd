@@ -1,0 +1,112 @@
+
+---
+title: "PGA Golf Course Route Optimization"
+author: "Alex Espey, Caitlin Bradley, Shea Rose"
+description: "A Java-based optimization application designed to generate efficient travel routes between golf courses using geographic data and heuristic algorithms."
+image: golfcourse.jpg
+categories: [Java, Optimization, Data Analysis, Software Development]
+---
+
+## Project Overview
+
+This project focuses on developing an interactive
+application that helps users identify golf courses
+within a specified geographic radius and generate
+an efficient travel route between selected courses.
+
+The application combines geographic data,
+optimization algorithms, and an interactive
+user interface to support travel planning
+and decision-making.
+
+## Project Objective
+
+The objective of this project was to develop
+a user-friendly application that reduces travel
+distance between golf courses while allowing
+users to customize their starting location
+and search radius.The Vaadin also allows the user to enter in their own handicap stats that allwo them to therefore calculate their expected success rate on each of the courses in the dataset. 
+
+## Tools and Technologies
+
+- Java
+- Vaadin
+- Tablesaw
+- CSV Data Processing
+- Haversine Distance Formula
+- Nearest Neighbor Heuristic
+- Object-Oriented Programming
+
+## Methodology
+
+The application uses geographic coordinates
+to identify golf courses within a user-defined
+radius.
+
+The Haversine formula calculates the distance
+between geographic locations using latitude
+and longitude.
+
+A nearest neighbor heuristic then generates
+a route by repeatedly selecting the closest
+unvisited golf course.
+
+This approach provides a computationally
+efficient solution without evaluating every
+possible route combination.
+
+## My Contribution
+
+My primary contribution was developing the
+heuristic optimization algorithm used to
+generate the golf course route.
+
+The algorithm identifies the nearest available
+golf course, adds it to the route, updates the
+current location, and repeats this process
+until all eligible courses have been visited.
+
+## Application Features
+
+- Custom starting latitude and longitude
+- User-defined search radius
+- Golf course filtering
+- Automated route generation
+- Total estimated travel mileage
+- Interactive Vaadin interface
+
+## Limitations
+
+The nearest neighbor heuristic does not
+guarantee a globally optimal solution.
+
+Additionally, the Haversine formula measures
+straight-line geographic distance rather
+than actual driving distance.
+
+## Skills Developed
+
+- Algorithm development
+- Heuristic optimization
+- Java programming
+- Geographic data analysis
+- User interface development
+- Software integration
+- Technical problem-solving
+- Team collaboration
+
+[View or download the full project report (PDF)](pga-team-document.pdf)
+
+
+The complete Java implementation, including the
+heuristic solver, geographic filtering, distance
+calculations, and Vaadin interface, is available
+on GitHub.
+
+## Java Source Code
+
+The complete Java implementation, including the heuristic solver, geographic filtering, distance calculations, and Vaadin interface, is available on GitHub.
+
+[View Java Source Code on GitHub](https://github.com/1269INEG22203/1269_22203_FinalProject_Team-08)
+
+
